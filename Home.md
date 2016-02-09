@@ -6,3 +6,4 @@ Welcome to the CBStoreHouseRefreshControl wiki!
 * Viral Malaysia app (in development)
 * GinsOnline (in development) Thanks for the framework
 Feel free to add your project here!
+* Redar app (in development) - http://redarapp.com
