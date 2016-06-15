@@ -7,3 +7,4 @@ Welcome to the CBStoreHouseRefreshControl wiki!
 * GinsOnline (in development) Thanks for the framework
 Feel free to add your project here!
 * Redar app (in development) - http://redarapp.com
+* Cryptozoology Today - https://geo.itunes.apple.com/gb/app/cryptozoology-today/id1087423602?mt=8 …
